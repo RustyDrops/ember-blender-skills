@@ -1,0 +1,5 @@
+name: blender_critters
+title: Blender Critters — one-line ambient creatures
+description: Add living movement to a Blender scene from a one-line description ("a few birds crossing the evening sky") using the cottage-proven critter rules and bird/flock builders in the blender-one-line-tools repo.
+category: Work and knowledge
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: blender_effects
+title: Blender Effects — fireflies, moon, rain
+description: Add ambient effects (fireflies, moon, rain, smoke, mist) to a Blender scene from a one-line description, using the cottage night-scene lessons and the working effect builders in the blender-one-line-tools repo.
+category: Work and knowledge
+include_in_prompt: false

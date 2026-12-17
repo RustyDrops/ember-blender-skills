@@ -1,0 +1,5 @@
+name: blender_texture_tools
+title: Blender Texture Tools — one-line procedural materials
+description: Turn a one-line description ("weathered grey stone", "rusty iron") into a procedural Blender material using the proven shader-kit library, render a preview, and QA it before calling it done.
+category: Work and knowledge
+include_in_prompt: false
