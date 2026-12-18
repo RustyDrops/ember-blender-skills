@@ -1,0 +1,5 @@
+name: human_construction
+title: Human Construction — believable people from a measured scaffold
+description: Build a human figure in Blender from scratch, no character tools or stock assets, using a measured joint scaffold, landmark ratios, layered face construction, clump hair, clothing clearance rules, and A-pose posing.
+category: Work and knowledge
+include_in_prompt: false

@@ -133,7 +133,7 @@ makes no light of its own; pair it with 02-lighting for the rig.
 
 `skills/` holds the same tools packaged as agent skills (a `SKILL.md`
 plus `skill.yaml` each): blender-texture-tools, blender-props,
-blender-critters, blender-effects, blender-skyboxes. To use one, copy
+blender-critters, blender-effects, blender-skyboxes, human-construction. To use one, copy
 its folder into your agent's custom skills directory and it will route
 matching requests to the tool and its rules automatically.
 
