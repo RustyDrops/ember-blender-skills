@@ -1,0 +1,5 @@
+name: blender_crucible_lint
+title: Blender Crucible Lint — hidden geometry defects, checked before render QA
+description: Lint an exported GLB of any Blender scene with Crucible (free, MIT) to catch defects a render cannot show: inconsistent winding, non-manifold edges, loose vertices, degenerate and duplicate geometry. Gate on errors only, never on boundary-edge warnings (open surfaces are by design). Fixes are made in Blender and verified by re-lint; Crucible is the checker, not the fixer.
+category: Work and knowledge
+include_in_prompt: false

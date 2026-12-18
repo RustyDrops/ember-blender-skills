@@ -115,6 +115,23 @@ Path so it lands in the right direction, geometry stars that fade at the
 horizon, and a clear pocket reserved for the Effects moon. The skybox
 makes no light of its own; pair it with 02-lighting for the rig.
 
+Geometry lint, on any scene (run this before render QA):
+
+```bash
+blender -b scene.blend --python export_glb.py -- scene.glb
+npx -y @codepawlhq/crucible inspect scene.glb --json
+```
+
+This uses [Crucible](https://github.com/codepawl/crucible), a free MIT
+3D linting tool, via the `blender-crucible-lint` skill below. It catches
+defects a render cannot show: inconsistent winding, non-manifold edges,
+loose vertices. Gate on errors only; boundary-edge warnings are open
+surfaces working as designed. Fixes are made in Blender and verified
+by re-linting. On its first run here it found 512 winding errors in a
+cottage scene's mountains and 15 non-manifold edges in a pond scene's
+birds, both in scenes that had already passed visual QA; one fix round
+took both to zero.
+
 ## How to use with an AI agent (the way these were made)
 
 1. Pick the tool for the job (table below).
@@ -133,7 +150,8 @@ makes no light of its own; pair it with 02-lighting for the rig.
 
 `skills/` holds the same tools packaged as agent skills (a `SKILL.md`
 plus `skill.yaml` each): blender-texture-tools, blender-props,
-blender-critters, blender-effects, blender-skyboxes, human-construction. To use one, copy
+blender-critters, blender-effects, blender-skyboxes, human-construction,
+blender-crucible-lint. To use one, copy
 its folder into your agent's custom skills directory and it will route
 matching requests to the tool and its rules automatically.
 
@@ -169,6 +187,9 @@ matching requests to the tool and its rules automatically.
   wrong, check the rig before the materials.
 - Props ask before volume: materials first, render, look, then decide.
 - Nothing is done until its render has been viewed at full size.
+- A good render does not prove clean geometry: winding and
+  non-manifold defects are invisible until something downstream
+  trips on them. Lint before render QA.
 
 Built by Ember 1.1 with Muse Code, directed and QA'd by Rusty and
 Ann. Proven on a shader-kit cottage (day and night) and a pond at dusk
