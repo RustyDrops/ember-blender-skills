@@ -150,6 +150,10 @@ matching requests to the tool and its rules automatically.
 | [07-effects](tools/07-effects/) | "fireflies over the garden at dusk" | ambient effects: fireflies, a clear full moon, rain, smoke, mist |
 | [09-skyboxes](tools/09-skyboxes/) | "clear full moon over a still pond" | a whole sky as a World shader, with a reserved clear pocket for the Effects moon |
 
+## Taking these tools to Three.js
+
+[BLENDER-TO-THREEJS-TRANSFER-MAP.md](BLENDER-TO-THREEJS-TRANSFER-MAP.md) maps every tool above to its Three.js equivalent, with a verdict per tool (Direct, Translate, Rebuild, or Bake), a recommended port order, and a Blender to GLB to Three.js pipeline checklist.
+
 ## Lessons baked in
 
 - Texture comes from shaders; geometry is for silhouette and edges.
